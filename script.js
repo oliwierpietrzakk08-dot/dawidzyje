@@ -1,0 +1,1 @@
+// Pusty plik JavaScript do potencjalnych dodatkowych funkcji
